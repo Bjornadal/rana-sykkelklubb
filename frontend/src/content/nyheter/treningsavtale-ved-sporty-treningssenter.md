@@ -7,4 +7,4 @@ image: ''
 
 Klubben har fått tilbud på ny treningsavtale for våre medlemmer.
 
-[Treningstilbud ved Sporty treningssentre](<https://ranasykkelklubb.no/images/uploads/Treningstilbud Sporty.pdf>)
+Her finner du info om **[Treningstilbud ved Sporty treningssentre](<https://ranasykkelklubb.no/images/uploads/Treningstilbud Sporty.pdf>)**
