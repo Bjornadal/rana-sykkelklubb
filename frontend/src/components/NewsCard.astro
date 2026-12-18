@@ -27,7 +27,7 @@ const imageUrl = image ? (image.startsWith("http") ? image : url(image)) : undef
       <img
         src={imageUrl}
         alt={title}
-        class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+        class="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-105"
         loading="lazy"
       />
     </div>
