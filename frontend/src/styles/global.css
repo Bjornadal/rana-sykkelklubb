@@ -1,6 +1,9 @@
 @import "tailwindcss";
+@plugin "@tailwindcss/typography";
 
 @theme {
+  --text-2xs: 0.6875rem;
+  --text-2xs--line-height: 1rem;
   --color-primary-50: #fef2f0;
   --color-primary-100: #fee3de;
   --color-primary-200: #feccc3;
